@@ -1,5 +1,7 @@
 # Customer Journey Composer
 
+**Case study:** [omerfkoc.dev/projects/customer-journey-composer](https://omerfkoc.dev/projects/customer-journey-composer)
+
 [![CI](https://github.com/negativexq/customer-journey-composer/actions/workflows/ci.yml/badge.svg)](https://github.com/negativexq/customer-journey-composer/actions/workflows/ci.yml)
 
 Turns a plain-language brief into a customer journey on a visual canvas: an entry event, waits, conditions, branches, email, SMS and push steps, and a goal that ends the journey. Claude or OpenAI proposes the journey, a person reviews and applies it, and a Go runtime on PostgreSQL executes the published version step by step for each customer. A Test Lab runs days of a journey in seconds on a virtual clock, and the live monitor follows every customer through it.
