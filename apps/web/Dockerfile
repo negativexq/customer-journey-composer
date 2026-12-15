@@ -8,7 +8,7 @@ RUN npm run build --workspace apps/web
 
 FROM nginx/nginx-unprivileged:1.30.7-alpine
 USER root
-RUN apk upgrade --no-cache libxslt
+RUN apk upgrade --no-cache
 USER nginx
 COPY apps/web/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /src/apps/web/dist /usr/share/nginx/html
